@@ -1,0 +1,24 @@
+{
+  "project_name": "CandleCraftMath — Precision Candle Wax, Fragrance Load & Wick Sizing Suite",
+  "canonical_origin": "https://candlecraftmath.pages.dev",
+  "knowledge_base_path": "/Users/computertrend/Downloads/google-seo-agent-operating-system",
+  "technical_profile": {
+    "rendering_architecture": "SSG",
+    "primary_language": "en-US",
+    "trailing_slash": true,
+    "sitemap_url": "https://candlecraftmath.pages.dev/sitemap.xml",
+    "robots_txt_url": "https://candlecraftmath.pages.dev/robots.txt"
+  },
+  "governance": {
+    "evidence_standard": "STRICT_GOOGLE_DOCUMENTED",
+    "required_gates": [
+      "pre-development",
+      "pre-publishing",
+      "post-launch"
+    ]
+  },
+  "search_console": {
+    "property_type": "URL-prefix",
+    "property_id": "https://candlecraftmath.pages.dev/"
+  }
+}
