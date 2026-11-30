@@ -25,7 +25,7 @@ DIST_DIR = ROOT_DIR / "dist"
 STATE_FILE = ROOT_DIR / "sitemap-state.json"
 KEY_FILE = ROOT_DIR / "indexnow-key.txt"
 
-BASE_URL = "https://candlecraftmath.mraqeel-pk-org.workers.dev"
+BASE_URL = "https://candlecraftmath.pages.dev"
 TODAY_ISO = datetime.now().strftime("%Y-%m-%d")
 
 # Daily Candle Crafting Tips (Deterministic Rotation based on day of year)
