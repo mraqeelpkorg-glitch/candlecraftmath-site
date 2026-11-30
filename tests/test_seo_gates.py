@@ -19,7 +19,7 @@ from pathlib import Path
 import xml.etree.ElementTree as ET
 
 DIST_DIR = Path(__file__).resolve().parent.parent / "dist"
-BASE_URL = "https://candlecraftmath.pages.dev"
+BASE_URL = "https://candlecraftmath.mraqeel-pk-org.workers.dev"
 
 
 def test_all():

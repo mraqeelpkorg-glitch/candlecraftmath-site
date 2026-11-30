@@ -25,7 +25,7 @@ DIST_DIR = ROOT_DIR / "dist"
 STATE_FILE = ROOT_DIR / "sitemap-state.json"
 KEY_FILE = ROOT_DIR / "indexnow-key.txt"
 
-BASE_URL = "https://candlecraftmath.pages.dev"
+BASE_URL = "https://candlecraftmath.mraqeel-pk-org.workers.dev"
 TODAY_ISO = datetime.now().strftime("%Y-%m-%d")
 
 # Daily Candle Crafting Tips (Deterministic Rotation based on day of year)
@@ -641,8 +641,9 @@ def indexnow_ping(changed_urls):
         return
 
     key = get_or_create_indexnow_key()
+    host_name = BASE_URL.replace("https://", "").replace("http://", "").strip("/")
     payload = {
-        "host": "candlecraftmath.pages.dev",
+        "host": host_name,
         "key": key,
         "keyLocation": f"{BASE_URL}/{key}.txt",
         "urlList": [f"{BASE_URL}{u}" for u in changed_urls]
